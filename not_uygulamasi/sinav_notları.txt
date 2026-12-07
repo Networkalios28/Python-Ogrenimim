@@ -1,0 +1,5 @@
+Ahmet Yılmaz:90,95,92
+Ayşe Demir:85,88,84
+Mehmet Kaya:75,80,78
+Zeynep Çelik:62,68,65
+Can Öztürk:45,50,40

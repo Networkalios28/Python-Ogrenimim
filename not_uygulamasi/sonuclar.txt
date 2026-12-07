@@ -1,0 +1,5 @@
+Ahmet Yılmaz, Harf Notu: AA, Ortalaması: 92.33
+Ayşe Demir, Harf Notu: BA, Ortalaması: 85.67
+Mehmet Kaya, Harf Notu: CB, Ortalaması: 77.67
+Zeynep Çelik, Harf Notu: DC, Ortalaması: 65.00
+Can Öztürk, Harf Notu: FF, Ortalaması: 45.00
